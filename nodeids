@@ -1,0 +1,5 @@
+[
+  "tests/test_bundle.py::test_all_ablation_cases_are_configurable",
+  "tests/test_bundle.py::test_energy_only_weights",
+  "tests/test_bundle.py::test_lhs_samples_are_within_bounds"
+]
